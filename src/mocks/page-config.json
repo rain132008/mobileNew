@@ -1,0 +1,51 @@
+{
+    "business_page": {
+        "tabs": [
+            {
+                "id": "overview",
+                "name": "总览",
+                "authCode": "TOPIC_OVERVIEW"
+            },
+            {
+                "id": "finance",
+                "name": "财务",
+                "authCode": "TOPIC_FINANCE"
+            },
+            {
+                "id": "history",
+                "name": "历史",
+                "authCode": "TOPIC_HISTORY"
+            }
+        ],
+        "cards": {
+            "overview": [
+                {
+                    "id": "kpi-card-001",
+                    "type": "KpiStats",
+                    "authCode": "CARD_KPI_PANEL",
+                    "props": {
+                        "title": "核心经营指标"
+                    }
+                },
+                {
+                    "id": "trend-card-001",
+                    "type": "TrendChart",
+                    "authCode": "CARD_TREND_CHART",
+                    "props": {
+                        "title": "营收趋势"
+                    }
+                }
+            ],
+            "finance": [
+                {
+                    "id": "table-card-001",
+                    "type": "SimpleTable",
+                    "authCode": "CARD_KPI_PANEL",
+                    "props": {
+                        "api": "/api/finance"
+                    }
+                }
+            ]
+        }
+    }
+}
